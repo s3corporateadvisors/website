@@ -1,14 +1,18 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>S3 Corporate Advisors — Accounting, Compliance &amp; Business Advisory</title>
-  <meta name="description" content="S3 Corporate Advisors provides structured accounting, GST, TDS, payroll, registrations, MIS reporting, and internal control reviews for growing businesses." />
+  <meta name="description"
+    content="S3 Corporate Advisors provides structured accounting, GST, TDS, payroll, registrations, MIS reporting, and internal control reviews for growing businesses." />
   <link rel="icon" type="image/png" href="Gemini_Generated_Image_8c3b547c2e409dd4.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
   <style>
     :root {
       --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -72,7 +76,9 @@
       --spotlight-color: rgba(37, 99, 235, 0.08);
     }
 
-    *, *::before, *::after {
+    *,
+    *::before,
+    *::after {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
@@ -477,6 +483,7 @@
 
     /* Custom Mouse Pointer Designs (Desktop Pointer Devices) */
     @media (hover: hover) and (pointer: fine) {
+
       body.custom-cursor-active,
       body.custom-cursor-active a,
       body.custom-cursor-active button,
@@ -577,7 +584,10 @@
       }
     }
 
-    @media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+    @media (hover: none),
+    (pointer: coarse),
+    (prefers-reduced-motion: reduce) {
+
       .cursor-dot,
       .cursor-ring,
       .cursor-aura {
@@ -781,11 +791,9 @@
       content: '';
       position: absolute;
       inset: 0;
-      background: radial-gradient(
-        380px circle at var(--mouse-x) var(--mouse-y),
-        var(--spotlight-color),
-        transparent 65%
-      );
+      background: radial-gradient(380px circle at var(--mouse-x) var(--mouse-y),
+          var(--spotlight-color),
+          transparent 65%);
       opacity: 0;
       transition: opacity 0.35s ease;
       pointer-events: none;
@@ -801,12 +809,12 @@
       opacity: 1;
     }
 
-    .service-card > *,
-    .package-card > *,
-    .process-step > *,
-    .control-panel > *,
-    .contact-card > *,
-    .cal-item > * {
+    .service-card>*,
+    .package-card>*,
+    .process-step>*,
+    .control-panel>*,
+    .contact-card>*,
+    .cal-item>* {
       position: relative;
       z-index: 1;
     }
@@ -950,9 +958,20 @@
       transform: translateY(-2px) scale(1.03);
     }
 
-    .risk-high { background: var(--rose-tint); color: var(--risk-high-text); }
-    .risk-med { background: var(--amber-tint); color: var(--risk-med-text); }
-    .risk-low { background: var(--green-tint); color: var(--risk-low-text); }
+    .risk-high {
+      background: var(--rose-tint);
+      color: var(--risk-high-text);
+    }
+
+    .risk-med {
+      background: var(--amber-tint);
+      color: var(--risk-med-text);
+    }
+
+    .risk-low {
+      background: var(--green-tint);
+      color: var(--risk-low-text);
+    }
 
     .disclaimer-box {
       margin-top: 1.25rem;
@@ -1228,6 +1247,7 @@
       .enquiry-grid {
         grid-template-columns: 1fr;
       }
+
       .enquiry-panel {
         padding: 1.6rem;
       }
@@ -1440,10 +1460,14 @@
         transform: none;
         transition: none;
       }
+
       .scroll-progress {
         display: none;
       }
-      *, *::before, *::after {
+
+      *,
+      *::before,
+      *::after {
         animation-duration: 0.01ms !important;
         transition-duration: 0.01ms !important;
       }
@@ -1451,13 +1475,19 @@
 
     /* Responsive */
     @media (max-width: 1024px) {
-      .hero-grid, .control-grid {
+
+      .hero-grid,
+      .control-grid {
         grid-template-columns: 1fr;
       }
+
       .services-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
-      .packages-grid, .process-grid, .calendar-grid {
+
+      .packages-grid,
+      .process-grid,
+      .calendar-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
     }
@@ -1475,21 +1505,30 @@
         padding: 1.25rem 1.5rem;
         gap: 1rem;
       }
+
       .nav-links.open {
         display: flex;
       }
+
       .mobile-menu-btn {
         display: inline-flex;
       }
-      .services-grid, .packages-grid, .process-grid, .contact-grid, .hero-metrics {
+
+      .services-grid,
+      .packages-grid,
+      .process-grid,
+      .contact-grid,
+      .hero-metrics {
         grid-template-columns: 1fr;
       }
+
       .hero-3d-wrap {
         height: 330px;
       }
     }
   </style>
 </head>
+
 <body>
   <div class="cursor-aura" id="cursorAura" aria-hidden="true"></div>
   <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
@@ -1519,8 +1558,8 @@
 
       <div class="nav-actions">
         <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light and dark theme">
-          <span id="themeIcon">☀️</span>
-          <span id="themeLabel">Light</span>
+          <span id="themeIcon">🌙</span>
+          <span id="themeLabel">Dark</span>
         </button>
         <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle menu">☰</button>
       </div>
@@ -1541,7 +1580,8 @@
           Clear Decisions.
         </h1>
         <p class="hero-sub">
-          S3 Corporate Advisors helps growing businesses stay ahead of monthly accounting, GST, TDS, payroll, registrations, and MIS reporting—with every filing reviewed by two people before submission.
+          S3 Corporate Advisors helps growing businesses stay ahead of monthly accounting, GST, TDS, payroll,
+          registrations, and MIS reporting—with every filing reviewed by two people before submission.
         </p>
         <div class="hero-ctas">
           <a href="#services" class="btn btn-primary">Explore Services</a>
@@ -1575,7 +1615,8 @@
       <div class="section-head">
         <span class="section-tag">Core Capabilities</span>
         <h2>Services Built for Day-to-Day Clarity</h2>
-        <p>Practical accounting, tax compliance, registrations, and management reporting designed to keep your business audit-ready and stress-free.</p>
+        <p>Practical accounting, tax compliance, registrations, and management reporting designed to keep your business
+          audit-ready and stress-free.</p>
       </div>
 
       <div class="services-grid">
@@ -1661,11 +1702,13 @@
           <div class="control-panel-inner">
             <div>
               <span class="section-tag">Risk &amp; Controls</span>
-              <h2 style="font-family: var(--font-display); font-size: 1.85rem; font-weight: 800; margin-bottom: 0.75rem;">
+              <h2
+                style="font-family: var(--font-display); font-size: 1.85rem; font-weight: 800; margin-bottom: 0.75rem;">
                 Internal Control &amp; Process Review
               </h2>
               <p style="color: var(--text-secondary); font-size: 0.96rem;">
-                Spot revenue leakages, control gaps, and compliance blind spots before they become costly. Ideal for growing teams, multi-branch operations, and inventory-heavy businesses.
+                Spot revenue leakages, control gaps, and compliance blind spots before they become costly. Ideal for
+                growing teams, multi-branch operations, and inventory-heavy businesses.
               </p>
               <div class="risk-badges" style="margin-bottom: 0;">
                 <span class="risk-badge risk-high">High Risk — Immediate Action</span>
@@ -1693,11 +1736,13 @@
       <div class="section-head">
         <span class="section-tag">Engagement Models</span>
         <h2>Flexible Packages Tailored to Your Stage</h2>
-        <p>Start with essential monthly compliance or add management reporting and control reviews. Pricing is scoped to transaction volume and complexity.</p>
+        <p>Start with essential monthly compliance or add management reporting and control reviews. Pricing is scoped to
+          transaction volume and complexity.</p>
       </div>
 
       <div class="packages-grid">
-        <div class="package-card" data-package="Essential Compliance" tabindex="0" role="button" aria-label="Enquire about Essential Compliance">
+        <div class="package-card" data-package="Essential Compliance" tabindex="0" role="button"
+          aria-label="Enquire about Essential Compliance">
           <div>
             <span class="package-tag">Monthly Retainer</span>
             <h3>Essential Compliance</h3>
@@ -1715,7 +1760,8 @@
           </div>
         </div>
 
-        <div class="package-card featured" data-package="Growth Support" tabindex="0" role="button" aria-label="Enquire about Growth Support">
+        <div class="package-card featured" data-package="Growth Support" tabindex="0" role="button"
+          aria-label="Enquire about Growth Support">
           <div>
             <span class="package-tag">Most Comprehensive</span>
             <h3>Growth Support</h3>
@@ -1733,7 +1779,8 @@
           </div>
         </div>
 
-        <div class="package-card" data-package="Control Review" tabindex="0" role="button" aria-label="Enquire about Control Review">
+        <div class="package-card" data-package="Control Review" tabindex="0" role="button"
+          aria-label="Enquire about Control Review">
           <div>
             <span class="package-tag">Diagnostic</span>
             <h3>Control Review</h3>
@@ -1751,7 +1798,8 @@
           </div>
         </div>
 
-        <div class="package-card" data-package="Project Work" tabindex="0" role="button" aria-label="Enquire about Project Work">
+        <div class="package-card" data-package="Project Work" tabindex="0" role="button"
+          aria-label="Enquire about Project Work">
           <div>
             <span class="package-tag">Scoped</span>
             <h3>Project Work</h3>
@@ -1778,7 +1826,8 @@
       <div class="section-head">
         <span class="section-tag">How We Work</span>
         <h2>Built-In Quality Through Two-Person Review</h2>
-        <p>Every engagement follows a disciplined workflow—from written engagement letters to maker–checker verification before any filing goes out.</p>
+        <p>Every engagement follows a disciplined workflow—from written engagement letters to maker–checker verification
+          before any filing goes out.</p>
       </div>
 
       <div class="process-grid">
@@ -1816,14 +1865,18 @@
         </div>
 
         <div class="enquiry-tabs" role="tablist" aria-label="Enquiry Type">
-          <button type="button" class="enquiry-tab active" data-tab="General Enquiry" role="tab" aria-selected="true">General Enquiry</button>
-          <button type="button" class="enquiry-tab" data-tab="Book Consultation" role="tab" aria-selected="false">Book Consultation</button>
-          <button type="button" class="enquiry-tab" data-tab="Existing Client" role="tab" aria-selected="false">Existing Client</button>
+          <button type="button" class="enquiry-tab active" data-tab="General Enquiry" role="tab"
+            aria-selected="true">General Enquiry</button>
+          <button type="button" class="enquiry-tab" data-tab="Book Consultation" role="tab" aria-selected="false">Book
+            Consultation</button>
+          <button type="button" class="enquiry-tab" data-tab="Existing Client" role="tab" aria-selected="false">Existing
+            Client</button>
         </div>
 
         <div class="selected-package-pill" id="selectedPackagePill">
           <span id="selectedPackageText">Selected Package: Growth Support</span>
-          <button type="button" class="clear-pkg-btn" id="clearPackageBtn" aria-label="Clear selected package">×</button>
+          <button type="button" class="clear-pkg-btn" id="clearPackageBtn"
+            aria-label="Clear selected package">×</button>
         </div>
 
         <form class="enquiry-form" id="enquiryForm">
@@ -1848,19 +1901,22 @@
 
           <div class="field-group">
             <label for="enqMessage">Your Message *</label>
-            <textarea id="enqMessage" class="field-control" placeholder="Briefly describe your requirement..." required></textarea>
+            <textarea id="enqMessage" class="field-control" placeholder="Briefly describe your requirement..."
+              required></textarea>
           </div>
 
           <label class="consent-row">
             <input type="checkbox" id="enqConsent" required />
-            <span>I agree that S3 Corporate Advisors may use the details I provide to respond to this request, as described in the <a href="#contact">Privacy Policy</a>.</span>
+            <span>I agree that S3 Corporate Advisors may use the details I provide to respond to this request, as
+              described in the <a href="privacy-policy.html">Privacy Policy</a>.</span>
           </label>
 
           <button type="submit" class="btn btn-primary enquiry-submit">Send Message →</button>
 
           <div class="enquiry-success" id="enqSuccess" role="status" aria-live="polite"></div>
         </form>
-        <iframe name="googleFormBridge" id="googleFormBridge" style="display: none;" title="Google Form Submission"></iframe>
+        <iframe name="googleFormBridge" id="googleFormBridge" style="display: none;"
+          title="Google Form Submission"></iframe>
       </div>
 
       <div class="contact-box">
@@ -1893,6 +1949,7 @@
         <img src="Gemini_Generated_Image_8c3b547c2e409dd4.png" alt="S3 Corporate Advisors" class="footer-logo" />
         <span>© 2026 S3 Corporate Advisors. All rights reserved.</span>
       </div>
+      <a href="privacy-policy.html" style="color: var(--text-secondary); text-decoration: underline; text-underline-offset: 3px;">Privacy Policy</a>
     </div>
   </footer>
 
@@ -1921,10 +1978,8 @@
       const savedTheme = localStorage.getItem('s3_theme');
       if (savedTheme === 'light' || savedTheme === 'dark') {
         applyTheme(savedTheme);
-      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
-        applyTheme('light');
       } else {
-        applyTheme('dark');
+        applyTheme('light');
       }
 
       toggleBtn.addEventListener('click', () => {
@@ -2657,4 +2712,5 @@
     })();
   </script>
 </body>
+
 </html>
