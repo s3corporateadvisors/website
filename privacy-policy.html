@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — S3 Corporate Advisors</title>
+  <meta name="description"
+    content="Privacy Policy for S3 Corporate Advisors explaining how personal and enquiry information is collected, used, stored, and protected." />
+  <link rel="icon" type="image/png" href="Gemini_Generated_Image_8c3b547c2e409dd4.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <style>
+    :root {
+      --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+      /* Brand */
+      --brand-blue: #2563eb;
+      --brand-blue-light: #38bdf8;
+      --brand-green: #10b981;
+      --brand-green-text: #34d399;
+      --accent-text: #38bdf8;
+      --gradient-brand: linear-gradient(135deg, #2563eb 0%, #10b981 100%);
+
+      /* Dark theme */
+      --bg-page: #070b14;
+      --bg-surface: #0e1628;
+      --bg-surface-elevated: #131e36;
+      --bg-glass: rgba(14, 22, 40, 0.78);
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      --border-subtle: rgba(148, 163, 184, 0.14);
+      --border-strong: rgba(56, 189, 248, 0.28);
+      --shadow-card: 0 20px 50px -15px rgba(2, 6, 23, 0.65);
+      --grid-line: rgba(148, 163, 184, 0.05);
+      --pill-bg: rgba(37, 99, 235, 0.14);
+      --pill-text: #60a5fa;
+    }
+
+    html[data-theme="light"] {
+      --bg-page: #f8fafc;
+      --bg-surface: #ffffff;
+      --bg-surface-elevated: #f1f5f9;
+      --bg-glass: rgba(255, 255, 255, 0.88);
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --brand-green-text: #047857;
+      --accent-text: #1d4ed8;
+      --border-subtle: rgba(15, 23, 42, 0.09);
+      --border-strong: rgba(37, 99, 235, 0.25);
+      --shadow-card: 0 18px 40px -16px rgba(15, 23, 42, 0.12);
+      --grid-line: rgba(15, 23, 42, 0.04);
+      --pill-bg: rgba(37, 99, 235, 0.08);
+      --pill-text: #1d4ed8;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: var(--font-body);
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    body {
+      line-height: 1.7;
+      overflow-x: hidden;
+      background-image:
+        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+
+    a {
+      color: var(--accent-text);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--bg-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 74px;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: var(--text-primary);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .brand:hover {
+      text-decoration: none;
+    }
+
+    .brand-logo {
+      width: 38px;
+      height: 38px;
+      border-radius: 9px;
+      background: #ffffff;
+      padding: 3px;
+      object-fit: contain;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--brand-green-text);
+      margin-top: -2px;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      height: 38px;
+      padding: 0 0.95rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      font-size: 0.84rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .back-link:hover {
+      text-decoration: none;
+      border-color: var(--border-strong);
+      transform: translateY(-1px);
+    }
+
+    .theme-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      height: 38px;
+      padding: 0 0.85rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      font-family: var(--font-body);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .theme-toggle:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-1px);
+    }
+
+    /* Main Policy Layout */
+    main {
+      padding: 3.5rem 0 5rem;
+    }
+
+    .policy-header {
+      margin-bottom: 2.25rem;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.32rem 0.85rem;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      color: var(--pill-text);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 1rem;
+      border: 1px solid var(--border-strong);
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 3.8vw, 2.75rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 0.65rem;
+    }
+
+    .effective-date {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .policy-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 20px;
+      padding: 2.5rem;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .policy-section h2 {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 0.65rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .policy-section h3 {
+      font-family: var(--font-display);
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin: 1rem 0 0.4rem;
+    }
+
+    .policy-section p {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.75rem;
+    }
+
+    .policy-section p:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-section ul {
+      margin: 0.5rem 0 0.85rem 1.25rem;
+      color: var(--text-secondary);
+      font-size: 0.94rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .info-box {
+      background: var(--bg-surface-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 1rem 1.25rem;
+      margin: 0.75rem 0;
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .info-box strong {
+      color: var(--text-primary);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border-subtle);
+      padding: 2rem 0;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 1.25rem;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .footer-logo {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      background: #ffffff;
+      padding: 2px;
+      object-fit: contain;
+      border: 1px solid var(--border-subtle);
+    }
+
+    @media (max-width: 640px) {
+      .policy-card {
+        padding: 1.5rem;
+      }
+
+      .brand-text span {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="brand" aria-label="S3 Corporate Advisors Home">
+        <img src="Gemini_Generated_Image_8c3b547c2e409dd4.png" alt="S3 Corporate Advisors" class="brand-logo" />
+        <div class="brand-text">
+          S3 Corporate Advisors
+          <span>Accounting · Tax · Controls</span>
+        </div>
+      </a>
+
+      <div class="nav-actions">
+        <a href="index.html" class="back-link">← Back to Home</a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light and dark theme">
+          <span id="themeIcon">🌙</span>
+          <span id="themeLabel">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="policy-header">
+        <span class="eyebrow">Legal &amp; Data Protection</span>
+        <h1>Privacy Policy</h1>
+        <p class="effective-date">S3 Corporate Advisors · Effective date: 23-12-26</p>
+      </div>
+
+      <article class="policy-card">
+        <section class="policy-section">
+          <h2>1. Who we are</h2>
+          <p>
+            This Privacy Policy explains how S3 Corporate Advisors (“we”, “us”, “our”) collects, uses, stores and shares
+            personal information when you visit our website, send us an enquiry or contact us.
+          </p>
+          <div class="info-box">
+            <div><strong>Business name:</strong> S3 Corporate Advisors</div>
+            <div><strong>Email:</strong> <a
+                href="mailto:s3corporateadvisors@gmail.com">s3corporateadvisors@gmail.com</a></div>
+            <div><strong>Phone:</strong> <a href="tel:+919597155761">9597155761</a></div>
+          </div>
+          <p>
+            We provide accounting, tax compliance, payroll, registration, MIS reporting and internal control review
+            services to businesses in India.
+          </p>
+        </section>
+
+        <section class="policy-section">
+          <h2>2. What this policy covers</h2>
+          <p>
+            This policy covers information you give us through our website, by email, by phone or on WhatsApp when you
+            enquire about our services. Once you become a client, the records and documents you share for your
+            engagement are also governed by the confidentiality terms in your written engagement letter. If the two ever
+            differ, the engagement letter applies to your client records.
+          </p>
+        </section>
+
+        <section class="policy-section">
+          <h2>3. Information we collect</h2>
+
+          <h3>Information you give us</h3>
+          <ul>
+            <li>Name, company name, email address and phone number</li>
+            <li>The message you write and the enquiry type or service package you select on our form</li>
+            <li>Any details you share when you speak or message with us</li>
+          </ul>
+
+          <h3>Information collected automatically</h3>
+          <ul>
+            <li>Your browser stores a small setting on your device to remember whether you chose light or dark mode. It
+              stays on your device and is not used to track you.</li>
+            <li>When you open our website, your browser connects to third-party services that deliver fonts and graphics
+              code (for example Google Fonts and a content delivery network). These services may receive your IP address
+              and basic browser details as part of delivering those files.</li>
+          </ul>
+          <p>
+            We do not currently use advertising cookies or analytics tools on our website. If we add them, we will
+            update this policy first.
+          </p>
+
+          <h3>Client information</h3>
+          <p>
+            If you engage us, we will also handle business records such as invoices, bank statements, GST and TDS data,
+            payroll inputs, PAN and registration details. We collect only what is needed to do the agreed work.
+          </p>
+        </section>
+
+        <section class="policy-section">
+          <h2>4. How we use your information</h2>
+          <p>We use your information to:</p>
+          <ul>
+            <li>Respond to your enquiry and arrange a call or consultation</li>
+            <li>Prepare a proposal and engagement letter</li>
+            <li>Provide the services you have engaged us for</li>
+            <li>Meet our legal, tax and professional obligations</li>
+            <li>Keep basic records of enquiries and improve our website and services</li>
+          </ul>
+          <p>
+            We rely on your consent when you submit our enquiry form, and on the need to perform an agreement or meet
+            legal obligations once you become a client. You can withdraw consent at any time, as explained in section 9.
+          </p>
+        </section>
+
+        <section class="policy-section">
+          <h2>5. How our enquiry form works</h2>
+          <p>
+            Our website enquiry form sends your details to a Google Form linked to our Google account. The responses are
+            stored in Google’s systems and are accessible only to our partners. Google processes this data under its own
+            terms and privacy policy.
+          </p>
+        </section>
+
+        <section class="policy-section">
+          <h2>6. Who we share information with</h2>
+          <p>We do not sell your personal information. We share it only as follows:</p>
+          <ul>
+            <li>Service providers that help us operate, such as Google (forms, email, storage), accounting and payroll
+              software providers, and website hosting providers. They may use the information only to provide their
+              services to us.</li>
+            <li>Professional partners such as an independent practising Chartered Accountant, a Company Secretary or an
+              advocate, only when needed for your engagement and with your knowledge.</li>
+            <li>Authorities and advisers where required by law, regulation, court order or professional standards, or to
+              protect our legal rights.</li>
+          </ul>
+        </section>
+
+        <section class="policy-section">
+          <h2>7. Storage, security and retention</h2>
+          <p>
+            We limit access to your information to our partners and team members who need it, use password-protected
+            accounts and take reasonable steps to protect information from loss, misuse or unauthorised access. No
+            online
+            system is completely secure, so we cannot guarantee absolute security.
+          </p>
+          <p>
+            Our service providers, including Google, may store data on servers located outside India.
+          </p>
+          <p>
+            We keep enquiry information for up to [12] months if you do not become a client, and then delete it. For
+            clients, we keep records for as long as needed to provide the services and for the period required by
+            applicable tax, company and professional laws. After that we delete or anonymise them.
+          </p>
+        </section>
+
+        <section class="policy-section">
+          <h2>8. Third-party links and messaging</h2>
+          <p>
+            Our website may link to other services such as Instagram, LinkedIn and WhatsApp. They have their own privacy
+            practices, and we are not responsible for them.
+          </p>
+        </section>
+
+        <section class="policy-section">
+          <h2>9. Your rights and choices</h2>
+          <p>Subject to applicable law, you may ask us to:</p>
+          <ul>
+            <li>Tell you what personal information we hold about you</li>
+            <li>Correct or update information that is wrong or incomplete</li>
+            <li>Delete your information, unless we must keep it by law</li>
+            <li>Withdraw consent for us to use your information for enquiries or marketing</li>
+            <li>Nominate another person to exercise your rights if you are unable to</li>
+          </ul>
+          <p>
+            To make a request, email <a
+              href="mailto:s3corporateadvisors@gmail.com?subject=Privacy%20request">s3corporateadvisors@gmail.com</a>
+            with the subject “Privacy request”. We may need to verify your identity before acting on it.
+          </p>
+        </section>
+
+        <section class="policy-section">
+          <h2>10. Children</h2>
+          <p>
+            Our services are meant for businesses and adults. We do not knowingly collect personal information from
+            anyone under 18.
+          </p>
+        </section>
+
+        <section class="policy-section">
+          <h2>11. Grievance officer</h2>
+          <p>If you have a concern about how we handle your information, please contact:</p>
+          <div class="info-box">
+            <div><strong>Grievance Officer:</strong> Sumanth sunilkumar</div>
+            <div><strong>Email:</strong> <a
+                href="mailto:s3corporateadvisors@gmail.com">s3corporateadvisors@gmail.com</a></div>
+            <div><strong>Phone:</strong> <a href="tel:+919489584548">9489584548</a></div>
+          </div>
+          <p>
+            We will acknowledge your complaint within [7] working days and aim to resolve it within [30] days.
+          </p>
+        </section>
+
+        <section class="policy-section">
+          <h2>12. Changes to this policy</h2>
+          <p>
+            We may update this policy from time to time. The latest version will be on this page with its effective
+            date. If we make a material change, we will take reasonable steps to let you know.
+          </p>
+        </section>
+
+        <section class="policy-section">
+          <h2>13. Governing law</h2>
+          <p>
+            This policy is governed by the laws of India.
+          </p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="Gemini_Generated_Image_8c3b547c2e409dd4.png" alt="S3 Corporate Advisors" class="footer-logo" />
+        <span>© 2026 S3 Corporate Advisors. All rights reserved.</span>
+      </div>
+      <a href="index.html">Home</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const htmlEl = document.documentElement;
+      const toggleBtn = document.getElementById('themeToggle');
+      const themeIcon = document.getElementById('themeIcon');
+      const themeLabel = document.getElementById('themeLabel');
+
+      function applyTheme(theme) {
+        htmlEl.setAttribute('data-theme', theme);
+        localStorage.setItem('s3_theme', theme);
+        if (theme === 'light') {
+          themeIcon.textContent = '🌙';
+          themeLabel.textContent = 'Dark';
+        } else {
+          themeIcon.textContent = '☀️';
+          themeLabel.textContent = 'Light';
+        }
+      }
+
+      const savedTheme = localStorage.getItem('s3_theme');
+      if (savedTheme === 'light' || savedTheme === 'dark') {
+        applyTheme(savedTheme);
+      } else {
+        applyTheme('light');
+      }
+
+      toggleBtn.addEventListener('click', () => {
+        const current = htmlEl.getAttribute('data-theme');
+        applyTheme(current === 'dark' ? 'light' : 'dark');
+      });
+    })();
+  </script>
+</body>
+
+</html>
